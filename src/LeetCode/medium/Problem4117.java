@@ -14,6 +14,7 @@ public class Problem4117 {
     //MB
     //Beats
     //57.57%
+    //https://leetcode.com/problems/minimum-range-after-sum-operations/solutions/8634291/java-o1-solution-by-tbekpro-tmi4/
 
 
     public static void main(String[] args) {
